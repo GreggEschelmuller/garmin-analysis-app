@@ -1,0 +1,62 @@
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+credentials.json
+tokens.json
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Personal and physiological data
+data/
+*.fit
+*.gpx
+*.tcx
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+
+# Model artifacts
+models/artifacts/
+*.pkl
+*.joblib
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Linting and type checking
+.ruff_cache/
+.mypy_cache/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+logs/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
